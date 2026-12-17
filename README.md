@@ -18,8 +18,6 @@ Co-built an agent that checks vendor contracts against a risk rubric, cites clau
 
 Co-built a tool that finds shopper questions a product listing can’t answer and proposes updates backed by sources for merchants to approve. In a held-out test, the share of answerable questions rose from **25.4% to 63%**, with no unsupported claims in the approved updates.
 
-[Demo setup](https://github.com/JJJJeny/IntentBridge/blob/main/webapp/README.md) · [Architecture](https://github.com/JJJJeny/IntentBridge/blob/main/docs/architecture.md) · [Evaluation](https://github.com/JJJJeny/IntentBridge/blob/main/results/test/04_evaluation_test_full_v3.ipynb)
-
 ### [Security Findings → Splunk](https://github.com/JJJJeny/security-findings-to-splunk)
 
 *Security integration · PM assessment prototype*
