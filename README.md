@@ -1,4 +1,4 @@
-# Hi, I'm Jenny Yang 😊
+# Hi, I'm Jenny Yang <img src="./assets/portfolio-avatar.svg" width="34" height="34" alt="" />
 
 I build and evaluate AI agents, with a focus on security and user experience.
 
