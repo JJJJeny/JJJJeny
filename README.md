@@ -2,8 +2,6 @@
 
 I build and evaluate AI agents, with a focus on security and user experience.
 
-Previously a PM intern at [Cloudflare](https://blog.cloudflare.com/certificate-transparency-monitoring-ga/), helping ship Certificate Transparency Monitoring to GA across 650K+ domains. M.S. Information Science at UT Austin · May 2027.
-
 [Portfolio](https://jjjjeny.github.io/) · [LinkedIn](https://www.linkedin.com/in/jenny-y/) · [Email](mailto:yungching68@gmail.com)
 
 ## Selected work
